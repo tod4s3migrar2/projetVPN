@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MiVPN</string>
+    <string name="notification_channel_name">Estado de MiVPN</string>
+    <string name="notification_channel_description">Notificación persistente durante la sesión VPN</string>
+</resources>
